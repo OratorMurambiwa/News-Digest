@@ -1,7 +1,0 @@
-streamlit
-feedparser
-requests
-beautifulsoup4
-python-dateutil
-networkx
-scikit-learn
